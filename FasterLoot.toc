@@ -11,9 +11,9 @@
 #
 ## Title: Faster Loot
 ## Notes: Makes the loot frame instant
-## Version: 20261117
+## Version: 20261129
 ## Author: Xarano
-## Category: Loot
+## Category: User Interface
 ## IconTexture: Interface\Icons\Inv_cape_special_treasure_c_01
 ## X-Curse-Project-ID: 261459
 ## X-WoWI-ID: 26759
