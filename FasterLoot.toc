@@ -1,4 +1,4 @@
-## Interface: 20200, 120107, 50504, 40402, 30405, 38002, 20506, 16001, 11509
+## Interface: 120200, 120107, 50504, 40402, 30405, 38002, 20506, 16001, 11509
 #
 # Mainline: 120200 (PTR), 120107 (Live)
 # Mists: 50504 (Live)
@@ -11,7 +11,7 @@
 #
 ## Title: Faster Loot
 ## Notes: Makes the loot frame instant
-## Version: 20261204
+## Version: 20261204-1
 ## Author: Xarano
 ## Category: User Interface
 ## IconTexture: Interface\Icons\Inv_cape_special_treasure_c_01
